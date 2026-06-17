@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lead Orthosis Center | সেরা সার্জিক্যাল ও কৃত্রিম অঙ্গ কেন্দ্র</title>
+    <!-- আইকনের জন্য FontAwesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <style>
+        /* বেসিক সেটআপ */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+        :root {
+            --brand-color: #f85606; /* দারাজের মত অরেঞ্জ কালার */
+            --bg-gray: #f5f5f5;
+            --text-dark: #212121;
+        }
+        body { background-color: var(--bg-gray); color: var(--text-dark); }
+        
+        /* হেডার / ন্যাভবার (Daraz Style) */
+        .navbar { background-color: #fff; padding: 15px 5%; display: flex; align-items: center; justify-content: space-between; position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        .logo { font-size: 24px; font-weight: bold; color: var(--brand-color); text-decoration: none; display: flex; align-items: center; gap: 10px; }
+        .logo i { font-size: 28px; }
+        .search-box { display: flex; flex: 1; margin: 0 30px; max-width: 700px; }
+        .search-box input { width: 100%; padding: 12px 15px; border: 2px solid var(--brand-color); outline: none; border-radius: 5px 0 0 5px; font-size: 15px; background: #f9f9f9; }
+        .search-box button { background: var(--brand-color); color: white; border: none; padding: 12px 25px; cursor: pointer; border-radius: 0 5px 5px 0; font-size: 16px; transition: 0.3s; }
+        .search-box button:hover { background: #d94b05; }
+        .contact-top { font-weight: bold; color: #444; font-size: 16px; }
+        
+        /* ক্যাটাগরি সেকশন */
+        .categories-container { background: #fff; margin-bottom: 20px; box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
+        .categories { display: flex; justify-content: center; gap: 40px; padding: 25px 5%; flex-wrap: wrap; max-width: 1200px; margin: 0 auto; }
+        .category-item { text-align: center; cursor: pointer; transition: transform 0.3s; width: 100px; }
+        .category-item:hover { transform: translateY(-5px); }
+        .category-item i { font-size: 30px; color: #fff; background: var(--brand-color); width: 60px; height: 60px; line-height: 60px; border-radius: 50%; margin-bottom: 10px; box-shadow: 0 4px 6px rgba(248,86,6,0.3); }
+        .category-item span { display: block; font-size: 14px; font-weight: bold; color: #555; }
+        
+        /* মেইন কন্টেইনার */
+        .container { padding: 0 5%; max-width: 1200px; margin: 0 auto; }
+        .section-title { font-size: 22px; margin-bottom: 20px; color: #444; padding-left: 10px; border-left: 4px solid var(--brand-color); }
+        
+        /* প্রোডাক্ট গ্রিড */
+        .product-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 20px; margin-bottom: 50px; }
+        .product-card { background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 5px rgba(0,0,0,0.08); transition: box-shadow 0.3s, transform 0.3s; cursor: pointer; }
+        .product-card:hover { box-shadow: 0 5px 15px rgba(0,0,0,0.2); transform: translateY(-3px); }
+        
+        /* নিচের লিংকগুলোতে আপনার আসল ছবির নাম দিবেন */
+        .product-img { width: 100%; height: 220px; object-fit: cover; border-bottom: 1px solid #eee; }
+        
+        .product-info { padding: 15px; }
+        .product-title { font-size: 15px; margin-bottom: 8px; color: var(--text-dark); line-height: 1.4; height: 42px; overflow: hidden; }
+        .product-price { font-size: 20px; color: var(--brand-color); font-weight: bold; margin-bottom: 12px; }
+        .btn-order { display: block; width: 100%; text-align: center; background: var(--brand-color); color: #fff; padding: 10px 0; text-decoration: none; border-radius: 4px; font-weight: bold; transition: 0.3s; border: none; font-size: 16px; cursor: pointer; }
+        .btn-order:hover { background: #d94b05; }
+
+        /* ফুটার */
+        .footer { background: #2e2e2e; color: #ccc; padding: 50px 5% 20px; margin-top: 40px; }
+        .footer-content { display: flex; flex-wrap: wrap; justify-content: space-between; max-width: 1200px; margin: 0 auto; gap: 30px; }
+        .footer-box { flex: 1; min-width: 250px; }
+        .footer-box h3 { color: #fff; margin-bottom: 20px; font-size: 18px; border-bottom: 2px solid var(--brand-color); display: inline-block; padding-bottom: 5px; }
+        .footer-box p { margin-bottom: 12px; line-height: 1.6; font-size: 14px; }
+        .footer-box i { color: var(--brand-color); margin-right: 8px; }
+        .footer-bottom { text-align: center; margin-top: 30px; padding-top: 15px; border-top: 1px solid #444; font-size: 13px; }
+
+        /* WhatsApp Floating Button */
+        .whatsapp-float { position: fixed; bottom: 30px; right: 30px; background: #25D366; color: white; border-radius: 50px; padding: 12px 20px; text-decoration: none; display: flex; align-items: center; gap: 10px; font-weight: bold; font-size: 16px; box-shadow: 2px 4px 10px rgba(0,0,0,0.2); z-index: 1000; transition: transform 0.3s; }
+        .whatsapp-float i { font-size: 24px; }
+        .whatsapp-float:hover { transform: scale(1.05); color: white; }
+
+        /* মোবাইল রেস্পন্সিভ */
+        @media (max-width: 768px) {
+            .navbar { flex-direction: column; gap: 15px; padding: 15px; }
+            .search-box { margin: 0; width: 100%; }
+            .contact-top { display: none; }
+            .categories { gap: 15px; padding: 15px; }
+            .category-item { width: 80px; }
+            .category-item i { width: 50px; height: 50px; line-height: 50px; font-size: 24px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ন্যাভবার (Navbar) -->
+    <div class="navbar">
+        <a href="#" class="logo">
+            <i class="fas fa-heartbeat"></i> Lead Orthosis
+        </a>
+        <div class="search-box">
+            <input type="text" placeholder="সার্জিক্যাল পণ্য বা কৃত্রিম অঙ্গ খুঁজুন...">
+            <button><i class="fas fa-search"></i></button>
+        </div>
+        <div class="contact-top">
+            <i class="fas fa-phone-alt" style="color: var(--brand-color);"></i> হটলাইন: 01710152294
+        </div>
+    </div>
+
+    <!-- ক্যাটাগরি সেকশন (Categories) -->
+    <div class="categories-container">
+        <div class="categories">
+            <div class="category-item">
+                <i class="fas fa-bone"></i>
+                <span>Knee Brace</span>
+            </div>
+            <div class="category-item">
+                <i class="fas fa-shoe-prints"></i>
+                <span>Prosthetic Leg</span>
+            </div>
+            <div class="category-item">
+                <i class="fas fa-wheelchair"></i>
+                <span>Wheelchair</span>
+            </div>
+            <div class="category-item">
+                <i class="fas fa-stethoscope"></i>
+                <span>Surgical Items</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- মেইন কন্টেন্ট / প্রোডাক্ট গ্রিড -->
+    <div class="container">
+        <h2 class="section-title">Just For You / আমাদের বিশেষ পণ্যসমূহ</h2>
+        
+        <div class="product-grid">
+            <!-- প্রোডাক্ট ১ -->
+            <div class="product-card">
+                <!-- এখানে src এর ভেতরে আপনার আসল ছবির নাম দিন, যেমন: knee-brace.jpg -->
+                <img src="https://images.unsplash.com/photo-1584043204475-8cc101d6c77a?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Knee Brace" class="product-img">
+                <div class="product-info">
+                    <h3 class="product-title">Knee Brace (হাঁটুর ব্রেস) - প্রিমিয়াম কোয়ালিটি</h3>
+                    <div class="product-price">৳ সাশ্রয়ী মূল্য</div>
+                    <a href="tel:01710152294" class="btn-order">অর্ডার করতে কল করুন</a>
+                </div>
+            </div>
+
+            <!-- প্রোডাক্ট ২ -->
+            <div class="product-card">
+                <!-- এখানে src এর ভেতরে আপনার আসল ছবির নাম দিন -->
+                <img src="https://plus.unsplash.com/premium_photo-1664476088265-fdfed3366914?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Prosthetic Leg" class="product-img">
+                <div class="product-info">
+                    <h3 class="product-title">আধুনিক কৃত্রিম পা ও হাত প্রতিস্থাপন সেবা</h3>
+                    <div class="product-price">পরামর্শ ফ্রি</div>
+                    <a href="tel:01710152294" class="btn-order">বিস্তারিত জানতে কল করুন</a>
+                </div>
+            </div>
+
+            <!-- প্রোডাক্ট ৩ -->
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1590123512248-18e0018a38de?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Wheelchair" class="product-img">
+                <div class="product-info">
+                    <h3 class="product-title">ফোল্ডিং হুইলচেয়ার এবং ওয়াকার - সেরা ব্র্যান্ড</h3>
+                    <div class="product-price">৳ সাশ্রয়ী মূল্য</div>
+                    <a href="tel:01710152294" class="btn-order">অর্ডার করতে কল করুন</a>
+                </div>
+            </div>
+
+            <!-- প্রোডাক্ট ৪ -->
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Surgical Belt" class="product-img">
+                <div class="product-info">
+                    <h3 class="product-title">সার্জিক্যাল বেল্ট ও আধুনিক সরঞ্জাম (১০০% অরিজিনাল)</h3>
+                    <div class="product-price">৳ সাশ্রয়ী মূল্য</div>
+                    <a href="tel:01710152294" class="btn-order">অর্ডার করতে কল করুন</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ফুটার (Footer) -->
+    <div class="footer">
+        <div class="footer-content">
+            <div class="footer-box">
+                <h3>Lead Orthosis Center</h3>
+                <p>ময়মনসিংহের সবচেয়ে বিশ্বস্ত সার্জিক্যাল এবং কৃত্রিম অঙ্গ প্রতিস্থাপন কেন্দ্র। আমরা দিচ্ছি সেরা মানের পণ্য ও নির্ভরযোগ্য সেবা।</p>
+            </div>
+            <div class="footer-box">
+                <h3>যোগাযোগের ঠিকানা</h3>
+                <p><i class="fas fa-map-marker-alt"></i> <b>শাখা ১:</b> ভাটিকাশর চার্চ গেট, ময়মনসিংহ।</p>
+                <p><i class="fas fa-map-marker-alt"></i> <b>শাখা ২:</b> বাঘমারা মোড় (DBBL এর পাশে), ময়মনসিংহ।</p>
+            </div>
+            <div class="footer-box">
+                <h3>হটলাইন</h3>
+                <p><i class="fas fa-phone-alt"></i> 01710152294 (উৎপল মজুমদার)</p>
+                <p><i class="fas fa-envelope"></i> info@leadorthosis.com (প্রযোজ্য হলে)</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Lead Orthosis Center. সর্বস্বত্ব সংরক্ষিত।</p>
+        </div>
+    </div>
+
+    <!-- হোয়াটসঅ্যাপ বাটন (Floating) -->
+    <a href="https://wa.me/8801710152294" target="_blank" class="whatsapp-float">
+        <i class="fab fa-whatsapp"></i> মেসেজ দিন
+    </a>
+
+</body>
+</html>

@@ -1,0 +1,1102 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<!--
+  ================================================================
+  LEAD ORTHOSIS CENTRE — website
+  ================================================================
+
+  HOW TO ADD A NEW PRODUCT (do this, nothing else, to add a product):
+    1. Put the product photo inside the "images" folder next to this
+       file. Give it a simple English filename, no spaces, e.g.
+       crutch.jpg  (NOT "IMG_2024 (3).jpg")
+    2. Scroll down to the section in this file called
+       "PRODUCT DATA — EDIT THIS LIST TO ADD / CHANGE PRODUCTS"
+       (search for that text, or press Ctrl+F).
+    3. Copy one product block (the part between { and }, comma
+       included) and paste it just above or below it.
+    4. Change nameBn, nameEn, image, price and category.
+    5. Save the file and upload it to GitHub. The product card is
+       built automatically — you never need to touch the HTML/CSS
+       for a new product.
+
+  HOW TO CHANGE THE WHATSAPP NUMBER OR PHONE NUMBER:
+    Search this file for 01710152294 and 8801710152294 and replace
+    every occurrence with your new number, in the same format.
+
+  If a photo hasn't been uploaded yet, or the filename doesn't match,
+  the card will automatically show a neutral placeholder icon
+  instead of a broken image — so the site never looks broken while
+  you're still adding photos.
+  ================================================================
+-->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Lead Orthosis Centre | কৃত্রিম পা, অর্থোসিস ও মেডিকেল মোবিলিটি সেন্টার, ময়মনসিংহ</title>
+<meta name="description" content="Lead Orthosis Centre, Mymensingh — prosthetic leg, artificial hand, AFO, KAFO, knee brace, medical & orthopedic shoes, wheelchair, walker and custom orthosis. কৃত্রিম পা, কৃত্রিম হাত, অর্থোসিস, মেডিকেল জুতা ও হুইলচেয়ার — ময়মনসিংহে দুটি শাখা।">
+<meta name="keywords" content="Lead Orthosis Centre, Lead Orthosis Mymensingh, orthosis centre Mymensingh, prosthetic leg Bangladesh, artificial hand Bangladesh, কৃত্রিম পা, কৃত্রিম পা ময়মনসিংহ, কৃত্রিম হাত, অর্থোসিস সেন্টার, মেডিকেল জুতা, অর্থোপেডিক জুতা, wheelchair Mymensingh, crutch Bangladesh, walker Bangladesh, AFO Bangladesh, KAFO Bangladesh, spinal brace Bangladesh">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://leadorthosis.com/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="business.business">
+<meta property="og:title" content="Lead Orthosis Centre | ময়মনসিংহের প্রস্থেটিক ও অর্থোসিস সেন্টার">
+<meta property="og:description" content="কৃত্রিম পা, কৃত্রিম হাত, অর্থোসিস, মেডিকেল জুতা, হুইলচেয়ার ও কাস্টম অর্থোসিস সেবা। দুটি শাখা — ভাটিকাশর ও বাঘমারা মোড়, ময়মনসিংহ।">
+<meta property="og:image" content="images/prosthetic-leg.jpg">
+<meta property="og:url" content="https://leadorthosis.com/">
+<meta property="og:locale" content="bn_BD">
+
+<!-- Fonts: Poppins/Inter for Latin, Hind Siliguri fills in Bengali glyphs automatically -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+
+<!-- Structured data: LocalBusiness (two branches) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalBusiness",
+      "name": "Lead Orthosis Centre - Vatikashar",
+      "image": "images/prosthetic-leg.jpg",
+      "telephone": "+8801710152294",
+      "priceRange": "Contact for price",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Vatikashar",
+        "addressLocality": "Mymensingh",
+        "addressCountry": "BD"
+      },
+      "areaServed": "Mymensingh, Bangladesh",
+      "url": "https://leadorthosis.com/"
+    },
+    {
+      "@type": "MedicalBusiness",
+      "name": "Lead Orthosis Centre - Bagmara Mor",
+      "image": "images/prosthetic-leg.jpg",
+      "telephone": "+8801710152294",
+      "priceRange": "Contact for price",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Bagmara Mor, beside Dutch-Bangla Bank",
+        "addressLocality": "Mymensingh",
+        "addressCountry": "BD"
+      },
+      "areaServed": "Mymensingh, Bangladesh",
+      "url": "https://leadorthosis.com/"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "কৃত্রিম পা কোথায় পাওয়া যায়? Where can I get a prosthetic leg in Bangladesh?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Lead Orthosis Centre, Mymensingh-এ কৃত্রিম পা (prosthetic leg) সরবরাহ ও ফিটিং সেবা দেওয়া হয়। বিস্তারিত জানতে কল বা হোয়াটসঅ্যাপ করুন।" }
+        },
+        {
+          "@type": "Question",
+          "name": "ময়মনসিংহে অর্থোসিস কোথায় পাওয়া যায়? Where can I find orthosis services in Mymensingh?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Lead Orthosis Centre-এর ময়মনসিংহে দুটি শাখা রয়েছে — ভাটিকাশর ও বাঘমারা মোড়, যেখানে অর্থোসিস সেবা পাওয়া যায়।" }
+        },
+        {
+          "@type": "Question",
+          "name": "মেডিকেল জুতা কোথায় পাওয়া যায়? Where can I buy medical shoes?",
+          "acceptedAnswer": { "@type": "Answer", "text": "আমাদের শাখাগুলোতে মেডিকেল ও অর্থোপেডিক জুতা পাওয়া যায়। কল করে সাইজ ও মূল্য জেনে নিন।" }
+        },
+        {
+          "@type": "Question",
+          "name": "হুইলচেয়ার কোথায় পাওয়া যায়? Where can I buy a wheelchair?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Lead Orthosis Centre-এ হুইলচেয়ার, ওয়াকার ও ক্রাচ পাওয়া যায়। হোয়াটসঅ্যাপে অর্ডার করা যায়।" }
+        },
+        {
+          "@type": "Question",
+          "name": "Knee brace কি পাওয়া যায়? Do you provide knee braces?",
+          "acceptedAnswer": { "@type": "Answer", "text": "হ্যাঁ, বিভিন্ন ধরনের knee brace আমাদের কাছে পাওয়া যায়।" }
+        },
+        {
+          "@type": "Question",
+          "name": "কৃত্রিম পায়ের দাম কত? How much does a prosthetic leg cost?",
+          "acceptedAnswer": { "@type": "Answer", "text": "মূল্য রোগীর প্রয়োজন ও ধরনের উপর নির্ভর করে, তাই সঠিক মূল্য জানতে সরাসরি কল বা হোয়াটসঅ্যাপে যোগাযোগ করুন।" }
+        },
+        {
+          "@type": "Question",
+          "name": "কাস্টম ব্রেস তৈরি করা হয় কি? Do you provide custom braces?",
+          "acceptedAnswer": { "@type": "Answer", "text": "হ্যাঁ, রোগীর মাপ অনুযায়ী কাস্টম অর্থোসিস ও ব্রেস তৈরি করা হয়।" }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+/* ============================================================
+   TOKENS
+   ============================================================ */
+:root{
+  --navy:#0B3D5C;
+  --navy-deep:#082B41;
+  --blue:#1571B0;
+  --blue-soft:#E8F3FA;
+  --green:#2FA97A;
+  --green-deep:#22815C;
+  --bg:#F6FAFB;
+  --ink:#12262F;
+  --muted:#5B7280;
+  --white:#FFFFFF;
+  --radius:16px;
+  --shadow:0 6px 20px rgba(11,61,92,0.10);
+  --shadow-hover:0 14px 34px rgba(11,61,92,0.16);
+  --wrap:1180px;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:'Inter','Hind Siliguri',sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.6;
+  padding-bottom:64px; /* room for mobile sticky bar */
+}
+h1,h2,h3,h4{
+  font-family:'Poppins','Hind Siliguri',sans-serif;
+  color:var(--navy-deep);
+  line-height:1.25;
+}
+img{max-width:100%;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font-family:inherit;cursor:pointer;}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 20px;}
+:focus-visible{outline:3px solid var(--green);outline-offset:2px;}
+@media (prefers-reduced-motion: reduce){
+  *{animation-duration:0.01ms !important;animation-iteration-count:1 !important;transition-duration:0.01ms !important;scroll-behavior:auto !important;}
+}
+
+/* language switching: show/hide based on <body> lang class */
+[data-bn],[data-en]{}
+body.lang-en [data-bn-only]{display:none !important;}
+body.lang-bn [data-en-only]{display:none !important;}
+
+/* ============================================================
+   TOP UTILITY BAR
+   ============================================================ */
+.topbar{
+  background:var(--navy-deep);
+  color:#cfe3ee;
+  font-size:13px;
+}
+.topbar .wrap{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:8px 20px;flex-wrap:wrap;gap:8px;
+}
+.topbar-info{display:flex;gap:18px;flex-wrap:wrap;}
+.topbar-info a{opacity:.9;}
+.topbar-info a:hover{opacity:1;color:#fff;}
+.lang-toggle{
+  display:flex;background:rgba(255,255,255,0.1);border-radius:20px;padding:3px;
+}
+.lang-toggle button{
+  border:none;background:transparent;color:#cfe3ee;padding:4px 12px;border-radius:16px;
+  font-size:13px;font-weight:600;transition:.2s;
+}
+.lang-toggle button.active{background:var(--green);color:#fff;}
+
+/* ============================================================
+   HEADER / NAV
+   ============================================================ */
+.navbar{
+  background:var(--white);
+  position:sticky;top:0;z-index:1000;
+  box-shadow:0 2px 10px rgba(11,61,92,0.08);
+}
+.navbar .wrap{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:14px 20px;gap:20px;
+}
+.logo{display:flex;align-items:center;gap:10px;font-family:'Poppins','Hind Siliguri',sans-serif;font-weight:700;font-size:20px;color:var(--navy);}
+.logo .mark{
+  width:42px;height:42px;border-radius:12px;
+  background:linear-gradient(145deg,var(--blue),var(--navy));
+  display:flex;align-items:center;justify-content:center;color:#fff;font-size:19px;
+  flex-shrink:0;
+}
+.logo small{display:block;font-family:'Inter','Hind Siliguri',sans-serif;font-weight:500;font-size:11px;color:var(--muted);letter-spacing:.02em;}
+.nav-links{display:flex;gap:26px;font-weight:600;font-size:15px;}
+.nav-links a{color:var(--navy);position:relative;padding:4px 0;}
+.nav-links a:hover{color:var(--blue);}
+.nav-cta{display:flex;gap:10px;}
+.nav-toggle{display:none;background:none;border:none;font-size:22px;color:var(--navy);}
+
+.btn{
+  display:inline-flex;align-items:center;gap:8px;justify-content:center;
+  padding:11px 20px;border-radius:10px;font-weight:600;font-size:14px;
+  border:2px solid transparent;transition:transform .15s, box-shadow .15s, background .15s;
+  white-space:nowrap;
+}
+.btn:hover{transform:translateY(-2px);}
+.btn-primary{background:var(--blue);color:#fff;box-shadow:0 6px 16px rgba(21,113,176,.28);}
+.btn-primary:hover{background:var(--navy);}
+.btn-whatsapp{background:var(--green);color:#fff;box-shadow:0 6px 16px rgba(47,169,122,.28);}
+.btn-whatsapp:hover{background:var(--green-deep);}
+.btn-outline{background:#fff;color:var(--navy);border-color:var(--blue-soft);}
+.btn-outline:hover{border-color:var(--blue);}
+.btn-ghost-light{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.35);}
+.btn-ghost-light:hover{background:rgba(255,255,255,.22);}
+.btn-sm{padding:8px 14px;font-size:13px;border-radius:8px;}
+.btn-block{width:100%;}
+
+/* ============================================================
+   HERO — signature: a "gait path" line, a nod to the walk the
+   centre helps restore, drawn once across hero and hushed after.
+   ============================================================ */
+.hero{
+  position:relative;
+  background:linear-gradient(160deg,var(--navy-deep) 0%,var(--navy) 55%,var(--blue) 130%);
+  color:#fff;overflow:hidden;
+}
+.hero .wrap{
+  display:grid;grid-template-columns:1.15fr 0.85fr;gap:40px;align-items:center;
+  padding:64px 20px 56px;position:relative;z-index:2;
+}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);
+  padding:6px 14px;border-radius:20px;font-size:13px;font-weight:600;margin-bottom:18px;
+  color:#d8ecf7;
+}
+.hero h1{color:#fff;font-size:clamp(30px,4.4vw,46px);font-weight:700;margin-bottom:6px;}
+.hero .tagline{color:#bcd7e6;font-size:15px;font-weight:600;letter-spacing:.03em;margin-bottom:18px;text-transform:uppercase;}
+.hero p.lead{font-size:17px;color:#dfeef7;max-width:52ch;margin-bottom:28px;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:30px;}
+.hero-stats{display:flex;gap:26px;flex-wrap:wrap;}
+.hero-stats div{border-left:3px solid var(--green);padding-left:12px;}
+.hero-stats strong{display:block;font-family:'Poppins','Hind Siliguri',sans-serif;font-size:20px;}
+.hero-stats span{font-size:13px;color:#bcd7e6;}
+
+.hero-card{
+  background:rgba(255,255,255,.08);
+  border:1px solid rgba(255,255,255,.18);
+  border-radius:20px;padding:26px;backdrop-filter:blur(6px);
+}
+.hero-card h3{color:#fff;font-size:16px;margin-bottom:16px;display:flex;align-items:center;gap:8px;}
+.hero-branch{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.14);}
+.hero-branch:last-child{border-bottom:none;}
+.hero-branch i{color:var(--green);margin-top:3px;}
+.hero-branch b{display:block;font-size:14px;color:#fff;}
+.hero-branch span{font-size:13px;color:#c9e0ee;}
+
+.gait-divider{display:block;width:100%;height:46px;line-height:0;}
+.gait-divider path{fill:var(--bg);}
+
+@media(max-width:900px){
+  .hero .wrap{grid-template-columns:1fr;padding-top:38px;}
+}
+
+/* ============================================================
+   SECTION SCAFFOLDING
+   ============================================================ */
+section{padding:64px 0;}
+.section-head{max-width:640px;margin:0 auto 38px;text-align:center;}
+.eyebrow{
+  display:inline-block;color:var(--green-deep);font-weight:700;font-size:13px;
+  letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px;
+}
+.section-head h2{font-size:clamp(24px,3vw,32px);margin-bottom:10px;}
+.section-head p{color:var(--muted);font-size:15.5px;}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease, transform .6s ease;}
+.reveal.in{opacity:1;transform:none;}
+
+/* ============================================================
+   CATEGORIES quick strip
+   ============================================================ */
+.cat-strip{background:#fff;border-bottom:1px solid #E7EEF2;}
+.cat-strip .wrap{display:flex;gap:14px;overflow-x:auto;padding:18px 20px;scrollbar-width:thin;}
+.cat-chip{
+  flex:0 0 auto;display:flex;flex-direction:column;align-items:center;gap:8px;
+  width:96px;text-align:center;color:var(--navy);font-size:12.5px;font-weight:600;
+}
+.cat-chip i{
+  width:52px;height:52px;border-radius:50%;background:var(--blue-soft);color:var(--blue);
+  display:flex;align-items:center;justify-content:center;font-size:20px;transition:.2s;
+}
+.cat-chip:hover i{background:var(--blue);color:#fff;transform:translateY(-3px);}
+
+/* ============================================================
+   PRODUCTS
+   ============================================================ */
+.products-bg{background:#fff;}
+.toolbar{
+  display:flex;gap:14px;flex-wrap:wrap;align-items:center;justify-content:space-between;
+  margin-bottom:28px;
+}
+.search-box{
+  flex:1;min-width:220px;position:relative;
+}
+.search-box input{
+  width:100%;padding:12px 16px 12px 42px;border-radius:10px;border:1.5px solid #DCE7EC;
+  font-size:14.5px;background:var(--bg);font-family:inherit;
+}
+.search-box input:focus{border-color:var(--blue);outline:none;}
+.search-box i{position:absolute;left:15px;top:50%;transform:translateY(-50%);color:var(--muted);}
+.filters{display:flex;gap:8px;flex-wrap:wrap;}
+.filter-btn{
+  padding:9px 16px;border-radius:20px;border:1.5px solid #DCE7EC;background:#fff;
+  font-size:13.5px;font-weight:600;color:var(--navy);transition:.15s;
+}
+.filter-btn.active,.filter-btn:hover{background:var(--navy);color:#fff;border-color:var(--navy);}
+
+.product-grid{
+  display:grid;grid-template-columns:repeat(2,1fr);gap:16px;
+}
+@media(min-width:700px){.product-grid{grid-template-columns:repeat(3,1fr);gap:22px;}}
+@media(min-width:1050px){.product-grid{grid-template-columns:repeat(4,1fr);}}
+
+.product-card{
+  background:#fff;border:1px solid #EAF1F4;border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);transition:transform .2s, box-shadow .2s;display:flex;flex-direction:column;
+}
+.product-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);}
+.product-photo{
+  position:relative;aspect-ratio:4/3;background:var(--blue-soft);overflow:hidden;cursor:zoom-in;
+}
+.product-photo img{width:100%;height:100%;object-fit:cover;transition:transform .35s;}
+.product-card:hover .product-photo img{transform:scale(1.06);}
+.product-photo .cat-tag{
+  position:absolute;top:10px;left:10px;background:rgba(11,61,92,.85);color:#fff;
+  font-size:11px;font-weight:600;padding:4px 10px;border-radius:20px;
+}
+.img-fallback{
+  width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:8px;color:var(--blue);background:repeating-linear-gradient(135deg,var(--blue-soft),var(--blue-soft) 10px,#eef6fa 10px,#eef6fa 20px);
+}
+.img-fallback i{font-size:26px;}
+.img-fallback span{font-size:11.5px;color:var(--muted);text-align:center;padding:0 10px;}
+
+.product-info{padding:16px;display:flex;flex-direction:column;gap:8px;flex:1;}
+.product-title{font-size:15px;font-weight:700;color:var(--navy-deep);}
+.product-title small{display:block;font-weight:500;color:var(--muted);font-size:12.5px;margin-top:2px;}
+.product-desc{font-size:13px;color:var(--muted);flex:1;}
+.product-price{font-size:13.5px;font-weight:700;color:var(--green-deep);}
+.product-actions{display:flex;gap:8px;margin-top:4px;}
+.product-actions .btn{flex:1;padding:9px 8px;font-size:12.5px;}
+
+.no-results{display:none;text-align:center;padding:50px 20px;color:var(--muted);}
+.no-results.show{display:block;}
+
+/* Lightbox */
+.lightbox{
+  position:fixed;inset:0;background:rgba(8,20,26,.9);display:none;align-items:center;justify-content:center;
+  z-index:3000;padding:24px;
+}
+.lightbox.open{display:flex;}
+.lightbox img{max-width:min(90vw,700px);max-height:80vh;border-radius:12px;}
+.lightbox-close{position:absolute;top:22px;right:26px;background:rgba(255,255,255,.15);color:#fff;border:none;width:42px;height:42px;border-radius:50%;font-size:18px;}
+
+/* ============================================================
+   SERVICES / WHY CHOOSE US
+   ============================================================ */
+.services-grid,.why-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;
+}
+.service-card,.why-card{
+  background:#fff;border-radius:var(--radius);padding:24px;box-shadow:var(--shadow);
+  border-top:3px solid var(--blue);
+}
+.service-card i{font-size:22px;color:var(--blue);background:var(--blue-soft);width:48px;height:48px;border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:14px;}
+.service-card h3{font-size:16px;margin-bottom:6px;}
+.service-card p{font-size:13.5px;color:var(--muted);}
+
+.why-bg{background:linear-gradient(180deg,#fff,var(--blue-soft) 120%);}
+.why-card{border-top-color:var(--green);display:flex;gap:12px;align-items:flex-start;padding:18px 20px;}
+.why-card i{color:var(--green-deep);font-size:18px;margin-top:2px;}
+.why-card span{font-size:14.5px;font-weight:600;color:var(--navy-deep);}
+
+/* ============================================================
+   ABOUT
+   ============================================================ */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center;}
+.about-grid p{color:var(--muted);margin-bottom:14px;font-size:15px;}
+.about-photo{
+  background:linear-gradient(145deg,var(--navy),var(--blue));
+  border-radius:20px;min-height:280px;display:flex;align-items:center;justify-content:center;
+  color:rgba(255,255,255,.85);flex-direction:column;gap:10px;
+}
+.about-photo i{font-size:42px;}
+@media(max-width:850px){.about-grid{grid-template-columns:1fr;}}
+
+/* ============================================================
+   BRANCHES
+   ============================================================ */
+.branch-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px;}
+.branch-card{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;}
+.branch-card .map-strip{
+  height:120px;background:linear-gradient(135deg,var(--blue-soft),var(--bg));
+  display:flex;align-items:center;justify-content:center;color:var(--blue);font-size:30px;
+}
+.branch-body{padding:22px;}
+.branch-body h3{font-size:17px;margin-bottom:4px;}
+.branch-body .addr-bn{color:var(--muted);font-size:14px;margin-bottom:2px;}
+.branch-body .addr-en{color:var(--muted);font-size:13px;margin-bottom:16px;}
+.branch-actions{display:flex;gap:8px;flex-wrap:wrap;}
+
+.gbp-note{
+  margin-top:30px;background:#fff;border:1.5px dashed #C9DCE6;border-radius:var(--radius);
+  padding:22px;font-size:14px;color:var(--muted);text-align:center;
+}
+.gbp-note strong{color:var(--navy-deep);display:block;margin-bottom:6px;font-size:15.5px;}
+
+/* ============================================================
+   FAQ
+   ============================================================ */
+.faq-list{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:12px;}
+.faq-item{background:#fff;border-radius:14px;box-shadow:var(--shadow);overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:18px 20px;
+  display:flex;justify-content:space-between;align-items:center;gap:14px;
+  font-weight:600;font-size:15px;color:var(--navy-deep);
+}
+.faq-q i{transition:transform .25s;color:var(--blue);flex-shrink:0;}
+.faq-item.open .faq-q i{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 20px;}
+.faq-item.open .faq-a{max-height:220px;padding-bottom:18px;}
+.faq-a p{font-size:14px;color:var(--muted);}
+
+/* ============================================================
+   CONTACT
+   ============================================================ */
+.contact-bg{background:var(--navy-deep);color:#fff;}
+.contact-bg .section-head h2{color:#fff;}
+.contact-bg .section-head p{color:#bcd7e6;}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px;}
+.contact-info{display:flex;flex-direction:column;gap:16px;}
+.contact-line{display:flex;gap:14px;align-items:flex-start;}
+.contact-line i{width:38px;height:38px;border-radius:10px;background:rgba(255,255,255,.1);display:flex;align-items:center;justify-content:center;color:var(--green);flex-shrink:0;}
+.contact-line b{display:block;font-size:14.5px;}
+.contact-line span{font-size:13.5px;color:#bcd7e6;}
+.contact-form{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.15);border-radius:var(--radius);padding:24px;}
+.contact-form label{display:block;font-size:13px;color:#cfe3ee;margin-bottom:6px;font-weight:600;}
+.contact-form input,.contact-form textarea,.contact-form select{
+  width:100%;padding:11px 13px;border-radius:9px;border:1px solid rgba(255,255,255,.25);
+  background:rgba(255,255,255,.08);color:#fff;font-family:inherit;font-size:14px;margin-bottom:14px;
+}
+.contact-form ::placeholder{color:#9db9c9;}
+.contact-form input:focus,.contact-form textarea:focus,.contact-form select:focus{outline:none;border-color:var(--green);}
+.social-row{display:flex;gap:10px;margin-top:6px;}
+.social-row a{
+  width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.1);
+  display:flex;align-items:center;justify-content:center;color:#fff;transition:.2s;
+}
+.social-row a:hover{background:var(--green);}
+@media(max-width:850px){.contact-grid{grid-template-columns:1fr;}}
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+footer{background:var(--navy-deep);color:#a9c6d6;padding:44px 0 20px;border-top:1px solid rgba(255,255,255,.08);}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px;margin-bottom:26px;}
+.footer-brand{display:flex;align-items:center;gap:10px;color:#fff;font-family:'Poppins','Hind Siliguri',sans-serif;font-weight:700;font-size:18px;margin-bottom:10px;}
+.footer-grid h4{color:#fff;font-size:14.5px;margin-bottom:14px;}
+.footer-grid ul{list-style:none;display:flex;flex-direction:column;gap:9px;font-size:13.5px;}
+.footer-grid a:hover{color:#fff;}
+.footer-bottom{text-align:center;font-size:12.5px;border-top:1px solid rgba(255,255,255,.1);padding-top:18px;}
+@media(max-width:750px){.footer-grid{grid-template-columns:1fr;}}
+
+/* ============================================================
+   STICKY MOBILE BOTTOM NAV
+   ============================================================ */
+.mobile-bar{
+  position:fixed;bottom:0;left:0;right:0;z-index:1500;background:#fff;
+  border-top:1px solid #E3ECEF;display:none;
+  box-shadow:0 -4px 16px rgba(11,61,92,.12);
+}
+.mobile-bar .wrap{display:flex;padding:0;max-width:none;}
+.mobile-bar a{
+  flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;
+  padding:9px 4px 8px;font-size:10.5px;font-weight:600;color:var(--muted);
+}
+.mobile-bar a i{font-size:17px;}
+.mobile-bar a.whatsapp{color:var(--green-deep);}
+.mobile-bar a.call{color:var(--blue);}
+@media(max-width:760px){
+  .mobile-bar{display:block;}
+  .nav-links,.nav-cta{display:none;}
+  .nav-toggle{display:block;}
+  body{padding-bottom:60px;}
+}
+
+/* mobile nav drawer */
+.mnav{display:none;flex-direction:column;gap:14px;background:#fff;padding:16px 20px 22px;border-top:1px solid #eee;}
+.mnav.open{display:flex;}
+.mnav a{font-weight:600;color:var(--navy);font-size:15px;}
+</style>
+</head>
+
+<body class="lang-bn">
+
+<!-- ================= TOP UTILITY BAR ================= -->
+<div class="topbar">
+  <div class="wrap">
+    <div class="topbar-info">
+      <a href="tel:01710152294"><i class="fas fa-phone-alt"></i> 01710152294</a>
+      <span data-bn-only>ময়মনসিংহে ২টি শাখা</span><span data-en-only>2 branches in Mymensingh</span>
+    </div>
+    <div class="lang-toggle" role="group" aria-label="Language switch">
+      <button type="button" id="btn-lang-bn" class="active" onclick="setLang('bn')">বাংলা</button>
+      <button type="button" id="btn-lang-en" onclick="setLang('en')">English</button>
+    </div>
+  </div>
+</div>
+
+<!-- ================= HEADER ================= -->
+<header class="navbar">
+  <div class="wrap">
+    <a href="#home" class="logo">
+      <span class="mark"><i class="fas fa-shoe-prints"></i></span>
+      <span>Lead Orthosis Centre<small data-bn-only>প্রস্থেটিক ও অর্থোসিস সেন্টার, ময়মনসিংহ</small><small data-en-only>Prosthetic &amp; Orthosis Centre, Mymensingh</small></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#products" data-bn-only>প্রোডাক্ট</a><a href="#products" data-en-only>Products</a>
+      <a href="#services" data-bn-only>সেবা</a><a href="#services" data-en-only>Services</a>
+      <a href="#branches" data-bn-only>শাখা</a><a href="#branches" data-en-only>Locations</a>
+      <a href="#faq" data-bn-only>প্রশ্নোত্তর</a><a href="#faq" data-en-only>FAQ</a>
+      <a href="#contact" data-bn-only>যোগাযোগ</a><a href="#contact" data-en-only>Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="tel:01710152294" class="btn btn-outline btn-sm"><i class="fas fa-phone-alt"></i> <span data-bn-only>কল করুন</span><span data-en-only>Call</span></a>
+      <a href="https://wa.me/8801710152294" target="_blank" rel="noopener" class="btn btn-whatsapp btn-sm"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false"><i class="fas fa-bars"></i></button>
+  </div>
+  <div class="mnav" id="mnav">
+    <a href="#products" data-bn-only>প্রোডাক্ট</a><a href="#products" data-en-only>Products</a>
+    <a href="#services" data-bn-only>সেবা</a><a href="#services" data-en-only>Services</a>
+    <a href="#branches" data-bn-only>শাখা</a><a href="#branches" data-en-only>Locations</a>
+    <a href="#faq" data-bn-only>প্রশ্নোত্তর</a><a href="#faq" data-en-only>FAQ</a>
+    <a href="#contact" data-bn-only>যোগাযোগ</a><a href="#contact" data-en-only>Contact</a>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="home">
+  <div class="wrap">
+    <div>
+      <span class="hero-eyebrow"><i class="fas fa-heart-circle-check"></i> <span data-bn-only>বিশ্বস্ত সেবা, ময়মনসিংহ</span><span data-en-only>Trusted care, Mymensingh</span></span>
+      <div class="tagline">Prosthetic • Orthosis • Medical Footwear • Mobility Solutions</div>
+      <h1>Lead Orthosis Centre</h1>
+      <p class="lead" data-bn-only>আপনার চলার স্বাধীনতা ফিরিয়ে দিতে আমরা পাশে আছি — কৃত্রিম অঙ্গ, অর্থোসিস, মেডিকেল জুতা ও মোবিলিটি সমাধান, এক জায়গায়।</p>
+      <p class="lead" data-en-only>We help restore mobility, confidence and independence — prosthetics, orthosis, medical footwear and mobility solutions, all in one place.</p>
+      <div class="hero-actions">
+        <a href="tel:01710152294" class="btn btn-primary"><i class="fas fa-phone-alt"></i> <span data-bn-only>এখনই কল করুন</span><span data-en-only>Call Now</span></a>
+        <a href="https://wa.me/8801710152294" target="_blank" rel="noopener" class="btn btn-whatsapp"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+        <a href="#products" class="btn btn-ghost-light"><i class="fas fa-cart-shopping"></i> <span data-bn-only>প্রোডাক্ট দেখুন</span><span data-en-only>Shop Products</span></a>
+        <a href="#branches" class="btn btn-ghost-light"><i class="fas fa-location-dot"></i> <span data-bn-only>শাখাসমূহ</span><span data-en-only>Our Locations</span></a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>2</strong><span data-bn-only>শাখা, ময়মনসিংহ</span><span data-en-only>Branches in Mymensingh</span></div>
+        <div><strong>18+</strong><span data-bn-only>প্রোডাক্ট ক্যাটাগরি</span><span data-en-only>Product categories</span></div>
+        <div><strong data-bn-only>সরাসরি</strong><strong data-en-only>Direct</strong><span data-bn-only>হোয়াটসঅ্যাপ পরামর্শ</span><span data-en-only>WhatsApp consultation</span></div>
+      </div>
+    </div>
+
+    <div class="hero-card">
+      <h3><i class="fas fa-map-location-dot"></i> <span data-bn-only>আমাদের শাখা</span><span data-en-only>Our Branches</span></h3>
+      <div class="hero-branch">
+        <i class="fas fa-location-dot"></i>
+        <div>
+          <b data-bn-only>শাখা ১ — ভাটিকাশর</b><b data-en-only>Branch 1 — Vatikashar</b>
+          <span data-bn-only>ভাটিকাশর চার্চ গেট, ময়মনসিংহ</span>
+          <span data-en-only>Vatikashar, Mymensingh</span>
+        </div>
+      </div>
+      <div class="hero-branch">
+        <i class="fas fa-location-dot"></i>
+        <div>
+          <b data-bn-only>শাখা ২ — বাঘমারা মোড়</b><b data-en-only>Branch 2 — Bagmara Mor</b>
+          <span data-bn-only>বাঘমারা মোড় (ডাচ বাংলা ব্যাংকের পাশে), ময়মনসিংহ</span>
+          <span data-en-only>Beside Dutch-Bangla Bank, Mymensingh</span>
+        </div>
+      </div>
+      <div class="hero-branch">
+        <i class="fas fa-phone-alt"></i>
+        <div><b>01710152294</b><span data-bn-only>প্রতিদিন যোগাযোগ করুন</span><span data-en-only>Reach us any day</span></div>
+      </div>
+    </div>
+  </div>
+  <svg class="gait-divider" viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0,32 C240,60 480,4 720,32 C960,60 1200,4 1440,32 L1440,60 L0,60 Z"></path></svg>
+</section>
+
+<!-- ================= CATEGORY QUICK STRIP ================= -->
+<nav class="cat-strip" aria-label="Product categories">
+  <div class="wrap">
+    <a href="#products" class="cat-chip" onclick="setFilter('prosthetic')"><i class="fas fa-shoe-prints"></i><span data-bn-only>প্রস্থেটিক</span><span data-en-only>Prosthetic</span></a>
+    <a href="#products" class="cat-chip" onclick="setFilter('orthosis')"><i class="fas fa-bone"></i><span data-bn-only>অর্থোসিস</span><span data-en-only>Orthosis</span></a>
+    <a href="#products" class="cat-chip" onclick="setFilter('footwear')"><i class="fas fa-socks"></i><span data-bn-only>মেডিকেল জুতা</span><span data-en-only>Medical Shoes</span></a>
+    <a href="#products" class="cat-chip" onclick="setFilter('mobility')"><i class="fas fa-wheelchair"></i><span data-bn-only>মোবিলিটি</span><span data-en-only>Mobility</span></a>
+    <a href="#products" class="cat-chip" onclick="setFilter('surgical')"><i class="fas fa-kit-medical"></i><span data-bn-only>সার্জিক্যাল</span><span data-en-only>Surgical</span></a>
+  </div>
+</nav>
+
+<!-- ================= PRODUCTS ================= -->
+<section class="products-bg" id="products">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow" data-bn-only>আমাদের পণ্য</span><span class="eyebrow" data-en-only>Our Products</span>
+      <h2 data-bn-only>প্রোডাক্ট ক্যাটালগ</h2><h2 data-en-only>Product Catalogue</h2>
+      <p data-bn-only>প্রতিটি পণ্যের সঠিক মূল্য রোগীর প্রয়োজন অনুযায়ী পরিবর্তিত হয় — বিস্তারিত জানতে কল বা হোয়াটসঅ্যাপ করুন।</p>
+      <p data-en-only>Exact pricing depends on each patient's needs — contact us on call or WhatsApp for details.</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="search-box">
+        <i class="fas fa-magnifying-glass"></i>
+        <input type="text" id="searchInput" data-bn-only-ph placeholder="প্রোডাক্ট খুঁজুন..." aria-label="Search products">
+      </div>
+      <div class="filters" id="filterBar">
+        <button class="filter-btn active" data-filter="all"><span data-bn-only>সব</span><span data-en-only>All</span></button>
+        <button class="filter-btn" data-filter="prosthetic"><span data-bn-only>প্রস্থেটিক</span><span data-en-only>Prosthetic</span></button>
+        <button class="filter-btn" data-filter="orthosis"><span data-bn-only>অর্থোসিস</span><span data-en-only>Orthosis</span></button>
+        <button class="filter-btn" data-filter="footwear"><span data-bn-only>মেডিকেল জুতা</span><span data-en-only>Medical Shoes</span></button>
+        <button class="filter-btn" data-filter="mobility"><span data-bn-only>মোবিলিটি</span><span data-en-only>Mobility</span></button>
+        <button class="filter-btn" data-filter="surgical"><span data-bn-only>সার্জিক্যাল</span><span data-en-only>Surgical</span></button>
+      </div>
+    </div>
+
+    <div class="product-grid" id="productGrid"></div>
+    <div class="no-results" id="noResults">
+      <i class="fas fa-box-open" style="font-size:30px;margin-bottom:10px;display:block;"></i>
+      <span data-bn-only>কোনো প্রোডাক্ট পাওয়া যায়নি। অন্য শব্দে খুঁজুন অথবা সরাসরি কল করুন।</span>
+      <span data-en-only>No products found. Try another search or call us directly.</span>
+    </div>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Close"><i class="fas fa-xmark"></i></button>
+  <img id="lightboxImg" src="" alt="">
+</div>
+
+<!-- ================= SERVICES ================= -->
+<section id="services">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow" data-bn-only>সেবাসমূহ</span><span class="eyebrow" data-en-only>Services</span>
+      <h2 data-bn-only>আমরা যা দিয়ে থাকি</h2><h2 data-en-only>What We Offer</h2>
+    </div>
+    <div class="services-grid">
+      <div class="service-card"><i class="fas fa-shoe-prints"></i><h3 data-bn-only>প্রস্থেটিক সেবা</h3><h3 data-en-only>Prosthetic Services</h3><p data-bn-only>কৃত্রিম পা ও হাত সরবরাহ ও ফিটিং।</p><p data-en-only>Prosthetic leg and arm supply &amp; fitting.</p></div>
+      <div class="service-card"><i class="fas fa-bone"></i><h3 data-bn-only>অর্থোটিক সেবা</h3><h3 data-en-only>Orthotic Services</h3><p data-bn-only>AFO, KAFO, স্পাইনাল ও সার্ভাইক্যাল ব্রেস।</p><p data-en-only>AFO, KAFO, spinal &amp; cervical bracing.</p></div>
+      <div class="service-card"><i class="fas fa-ruler-combined"></i><h3 data-bn-only>কাস্টম ব্রেস তৈরি</h3><h3 data-en-only>Custom Brace Fabrication</h3><p data-bn-only>রোগীর মাপ অনুযায়ী তৈরি করা অর্থোসিস।</p><p data-en-only>Orthosis built to each patient's measurements.</p></div>
+      <div class="service-card"><i class="fas fa-socks"></i><h3 data-bn-only>মেডিকেল ফুটওয়্যার</h3><h3 data-en-only>Medical Footwear</h3><p data-bn-only>ডায়াবেটিক ও অর্থোপেডিক জুতা।</p><p data-en-only>Diabetic and orthopedic footwear.</p></div>
+      <div class="service-card"><i class="fas fa-wheelchair"></i><h3 data-bn-only>মোবিলিটি সরঞ্জাম</h3><h3 data-en-only>Mobility Equipment</h3><p data-bn-only>হুইলচেয়ার, ওয়াকার, ক্রাচ, ওয়াকিং স্টিক।</p><p data-en-only>Wheelchairs, walkers, crutches, walking sticks.</p></div>
+      <div class="service-card"><i class="fas fa-kit-medical"></i><h3 data-bn-only>সার্জিক্যাল ও হাসপাতাল পণ্য</h3><h3 data-en-only>Surgical &amp; Hospital Products</h3><p data-bn-only>সার্জিক্যাল সরঞ্জাম ও হাসপাতাল বেড।</p><p data-en-only>Surgical items and hospital beds.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WHY CHOOSE US ================= -->
+<section class="why-bg">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow" data-bn-only>কেন আমরা</span><span class="eyebrow" data-en-only>Why Us</span>
+      <h2 data-bn-only>কেন Lead Orthosis Centre বেছে নেবেন?</h2>
+      <h2 data-en-only>Why Choose Lead Orthosis Centre?</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-card"><i class="fas fa-check"></i><span data-bn-only>কাস্টম ফিটিং</span><span data-en-only>Custom fitting</span></div>
+      <div class="why-card"><i class="fas fa-check"></i><span data-bn-only>রোগী-কেন্দ্রিক সেবা</span><span data-en-only>Patient-focused service</span></div>
+      <div class="why-card"><i class="fas fa-check"></i><span data-bn-only>প্রস্থেটিক ও অর্থোটিক সমাধান</span><span data-en-only>Prosthetic &amp; orthotic solutions</span></div>
+      <div class="why-card"><i class="fas fa-check"></i><span data-bn-only>মোবিলিটি পণ্য</span><span data-en-only>Mobility products</span></div>
+      <div class="why-card"><i class="fas fa-check"></i><span data-bn-only>মেডিকেল ফুটওয়্যার</span><span data-en-only>Medical footwear</span></div>
+      <div class="why-card"><i class="fas fa-check"></i><span data-bn-only>মানসম্পন্ন সাপোর্ট</span><span data-en-only>Quality support</span></div>
+      <div class="why-card"><i class="fas fa-check"></i><span data-bn-only>হোয়াটসঅ্যাপ পরামর্শ</span><span data-en-only>WhatsApp consultation</span></div>
+      <div class="why-card"><i class="fas fa-check"></i><span data-bn-only>ময়মনসিংহে দুটি শাখা</span><span data-en-only>Two locations in Mymensingh</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about">
+  <div class="wrap about-grid">
+    <div>
+      <span class="eyebrow" data-bn-only>আমাদের সম্পর্কে</span><span class="eyebrow" data-en-only>About Us</span>
+      <h2 data-bn-only>Lead Orthosis Centre সম্পর্কে</h2><h2 data-en-only>About Lead Orthosis Centre</h2>
+      <p data-bn-only>Lead Orthosis Centre ময়মনসিংহে অবস্থিত একটি প্রস্থেটিক, অর্থোসিস ও মেডিকেল মোবিলিটি পণ্যের কেন্দ্র। আমরা কৃত্রিম অঙ্গ, ব্রেস, মেডিকেল জুতা, হুইলচেয়ার ও সার্জিক্যাল পণ্য নিয়ে কাজ করি — যাতে রোগীরা প্রয়োজনীয় সহায়তা সহজে পেতে পারেন।</p>
+      <p data-en-only>Lead Orthosis Centre is a prosthetic, orthosis and medical mobility products centre based in Mymensingh. We work with prosthetics, braces, medical footwear, wheelchairs and surgical products, so patients can access the support they need close to home.</p>
+      <p data-bn-only>ভাটিকাশর ও বাঘমারা মোড় — এই দুটি শাখার মাধ্যমে আমরা ময়মনসিংহ শহরের বিভিন্ন এলাকার মানুষের কাছাকাছি থাকার চেষ্টা করি।</p>
+      <p data-en-only>Through our two branches in Vatikashar and Bagmara Mor, we aim to stay close to people across Mymensingh.</p>
+    </div>
+    <div class="about-photo">
+      <i class="fas fa-hand-holding-medical"></i>
+      <span data-bn-only>বিশ্বস্ত স্থানীয় সেবা</span>
+      <span data-en-only>Trusted local care</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= BRANCHES ================= -->
+<section id="branches" style="background:#fff;">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow" data-bn-only>শাখাসমূহ</span><span class="eyebrow" data-en-only>Locations</span>
+      <h2 data-bn-only>আমাদের শাখা</h2><h2 data-en-only>Our Locations</h2>
+    </div>
+    <div class="branch-grid">
+      <div class="branch-card">
+        <div class="map-strip"><i class="fas fa-location-dot"></i></div>
+        <div class="branch-body">
+          <h3 data-bn-only>শাখা ১ — ভাটিকাশর</h3><h3 data-en-only>Branch 1 — Vatikashar</h3>
+          <p class="addr-bn" data-bn-only>ভাটিকাশর চার্চ গেট, ময়মনসিংহ</p>
+          <p class="addr-en" data-en-only>Vatikashar, Mymensingh, Bangladesh</p>
+          <div class="branch-actions">
+            <a href="tel:01710152294" class="btn btn-outline btn-sm"><i class="fas fa-phone-alt"></i> <span data-bn-only>কল</span><span data-en-only>Call</span></a>
+            <a href="https://wa.me/8801710152294" target="_blank" rel="noopener" class="btn btn-whatsapp btn-sm"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Vatikashar%20Mymensingh" target="_blank" rel="noopener" class="btn btn-primary btn-sm"><i class="fas fa-map"></i> <span data-bn-only>ম্যাপ</span><span data-en-only>Map</span></a>
+          </div>
+        </div>
+      </div>
+      <div class="branch-card">
+        <div class="map-strip"><i class="fas fa-location-dot"></i></div>
+        <div class="branch-body">
+          <h3 data-bn-only>শাখা ২ — বাঘমারা মোড়</h3><h3 data-en-only>Branch 2 — Bagmara Mor</h3>
+          <p class="addr-bn" data-bn-only>বাঘমারা মোড়, ডাচ বাংলা ব্যাংকের পাশে, ময়মনসিংহ</p>
+          <p class="addr-en" data-en-only>Bagmara Mor, beside Dutch-Bangla Bank, Mymensingh</p>
+          <div class="branch-actions">
+            <a href="tel:01710152294" class="btn btn-outline btn-sm"><i class="fas fa-phone-alt"></i> <span data-bn-only>কল</span><span data-en-only>Call</span></a>
+            <a href="https://wa.me/8801710152294" target="_blank" rel="noopener" class="btn btn-whatsapp btn-sm"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Bagmara%20Mor%20Dutch%20Bangla%20Bank%20Mymensingh" target="_blank" rel="noopener" class="btn btn-primary btn-sm"><i class="fas fa-map"></i> <span data-bn-only>ম্যাপ</span><span data-en-only>Map</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="gbp-note">
+      <strong data-bn-only>Google-এ আমাদের খুঁজুন</strong><strong data-en-only>Find Us on Google</strong>
+      <span data-bn-only>আরও ভালোভাবে খুঁজে পেতে আমরা আলাদাভাবে Google Business Profile যুক্ত করব। সঠিক ঠিকানা, রিভিউ ও ছবি স্থানীয় সার্চে সহায়ক হয় — যদিও কোনো নির্দিষ্ট র‍্যাঙ্কিং নিশ্চিত করা যায় না।</span>
+      <span data-en-only>We'll connect a Google Business Profile separately for better discoverability. Accurate business info, reviews and photos help with local search — though no specific ranking can ever be guaranteed.</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section id="faq" style="background:var(--bg);">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow" data-bn-only>সাধারণ জিজ্ঞাসা</span><span class="eyebrow" data-en-only>FAQ</span>
+      <h2 data-bn-only>প্রায়শই জিজ্ঞাসিত প্রশ্ন</h2><h2 data-en-only>Frequently Asked Questions</h2>
+    </div>
+    <div class="faq-list" id="faqList"></div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="contact-bg" id="contact">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow" style="color:#8fd6b8;" data-bn-only>যোগাযোগ</span><span class="eyebrow" style="color:#8fd6b8;" data-en-only>Contact</span>
+      <h2 data-bn-only>আমাদের সাথে যোগাযোগ করুন</h2><h2 data-en-only>Get in Touch</h2>
+    </div>
+    <div class="contact-grid">
+      <div>
+        <div class="contact-info">
+          <div class="contact-line"><i class="fas fa-location-dot"></i><div><b>Lead Orthosis Centre</b><span data-bn-only>ময়মনসিংহ, বাংলাদেশ</span><span data-en-only>Mymensingh, Bangladesh</span></div></div>
+          <div class="contact-line"><i class="fas fa-phone-alt"></i><div><b>01710152294</b><span data-bn-only>ফোন</span><span data-en-only>Phone</span></div></div>
+          <div class="contact-line"><i class="fab fa-whatsapp"></i><div><b>+8801710152294</b><span data-bn-only>হোয়াটসঅ্যাপ</span><span data-en-only>WhatsApp</span></div></div>
+        </div>
+        <div class="hero-actions" style="margin-top:22px;">
+          <a href="tel:01710152294" class="btn btn-primary"><i class="fas fa-phone-alt"></i> <span data-bn-only>এখনই কল করুন</span><span data-en-only>Call Now</span></a>
+          <a href="https://wa.me/8801710152294" target="_blank" rel="noopener" class="btn btn-whatsapp"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+          <a href="https://www.google.com/maps/search/?api=1&query=Lead+Orthosis+Centre+Mymensingh" target="_blank" rel="noopener" class="btn btn-ghost-light"><i class="fas fa-diamond-turn-right"></i> <span data-bn-only>ডিরেকশন</span><span data-en-only>Get Directions</span></a>
+        </div>
+        <p style="margin-top:22px;font-size:13px;color:#9db9c9;" data-bn-only>সোশ্যাল মিডিয়া (লিংক পরে যুক্ত করুন):</p>
+        <p style="margin-top:22px;font-size:13px;color:#9db9c9;" data-en-only>Social media (add your links later):</p>
+        <div class="social-row">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://wa.me/8801710152294" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contactForm">
+        <label for="cf-name" data-bn-only>নাম</label><label for="cf-name" data-en-only>Name</label>
+        <input id="cf-name" name="name" type="text" required>
+        <label for="cf-phone" data-bn-only>ফোন নম্বর</label><label for="cf-phone" data-en-only>Phone</label>
+        <input id="cf-phone" name="phone" type="tel" required>
+        <label for="cf-product" data-bn-only>পণ্য / সেবা</label><label for="cf-product" data-en-only>Product / Service</label>
+        <input id="cf-product" name="product" type="text">
+        <label for="cf-msg" data-bn-only>বার্তা</label><label for="cf-msg" data-en-only>Message</label>
+        <textarea id="cf-msg" name="message" rows="3"></textarea>
+        <button type="submit" class="btn btn-whatsapp btn-block"><i class="fab fa-whatsapp"></i> <span data-bn-only>হোয়াটসঅ্যাপে পাঠান</span><span data-en-only>Send via WhatsApp</span></button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><i class="fas fa-shoe-prints"></i> Lead Orthosis Centre</div>
+        <p style="font-size:13px;margin-bottom:10px;">Prosthetic | Orthosis | Medical Footwear | Mobility Solutions</p>
+        <p style="font-size:13px;" data-bn-only>ময়মনসিংহ, বাংলাদেশ</p>
+        <p style="font-size:13px;" data-en-only>Mymensingh, Bangladesh</p>
+        <p style="font-size:13px;margin-top:10px;"><i class="fas fa-phone-alt"></i> 01710152294 &nbsp; <i class="fab fa-whatsapp"></i> +8801710152294</p>
+      </div>
+      <div>
+        <h4 data-bn-only>শাখাসমূহ</h4><h4 data-en-only>Branches</h4>
+        <ul>
+          <li><a href="#branches" data-bn-only>ভাটিকাশর</a><a href="#branches" data-en-only>Vatikashar</a></li>
+          <li><a href="#branches" data-bn-only>বাঘমারা মোড়</a><a href="#branches" data-en-only>Bagmara Mor</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-bn-only>কুইক লিংক</h4><h4 data-en-only>Quick Links</h4>
+        <ul>
+          <li><a href="#products" data-bn-only>প্রোডাক্ট</a><a href="#products" data-en-only>Products</a></li>
+          <li><a href="#services" data-bn-only>সেবা</a><a href="#services" data-en-only>Services</a></li>
+          <li><a href="#about" data-bn-only>আমাদের সম্পর্কে</a><a href="#about" data-en-only>About</a></li>
+          <li><a href="#contact" data-bn-only>যোগাযোগ</a><a href="#contact" data-en-only>Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; 2026 Lead Orthosis Centre. <span data-bn-only>সর্বস্বত্ব সংরক্ষিত।</span><span data-en-only>All rights reserved.</span></div>
+  </div>
+</footer>
+
+<!-- ================= STICKY MOBILE BOTTOM NAV ================= -->
+<div class="mobile-bar">
+  <div class="wrap">
+    <a href="#home"><i class="fas fa-house"></i><span data-bn-only>হোম</span><span data-en-only>Home</span></a>
+    <a href="#products"><i class="fas fa-cart-shopping"></i><span data-bn-only>প্রোডাক্ট</span><span data-en-only>Products</span></a>
+    <a href="tel:01710152294" class="call"><i class="fas fa-phone-alt"></i><span data-bn-only>কল</span><span data-en-only>Call</span></a>
+    <a href="https://wa.me/8801710152294" target="_blank" rel="noopener" class="whatsapp"><i class="fab fa-whatsapp"></i><span>WhatsApp</span></a>
+    <a href="#branches"><i class="fas fa-location-dot"></i><span data-bn-only>শাখা</span><span data-en-only>Location</span></a>
+  </div>
+</div>
+
+<script>
+/* ============================================================
+   PRODUCT DATA — EDIT THIS LIST TO ADD / CHANGE PRODUCTS
+   Each product needs: nameBn, nameEn, descBn, descEn, image,
+   price (leave as-is if you don't want to show a real price),
+   category (one of: prosthetic, orthosis, footwear, mobility, surgical)
+   ============================================================ */
+const products = [
+  { nameBn:"কৃত্রিম পা", nameEn:"Prosthetic Leg", descBn:"আধুনিক কৃত্রিম পা সরবরাহ ও ফিটিং সেবা।", descEn:"Modern prosthetic leg supply and fitting service.", image:"images/prosthetic-leg.jpg", price:"contact", category:"prosthetic" },
+  { nameBn:"কৃত্রিম হাত", nameEn:"Artificial Hand", descBn:"কার্যকরী কৃত্রিম হাত প্রতিস্থাপন সেবা।", descEn:"Functional artificial hand replacement service.", image:"images/artificial-hand.jpg", price:"contact", category:"prosthetic" },
+  { nameBn:"AFO (অ্যাংকেল ফুট অর্থোসিস)", nameEn:"AFO (Ankle Foot Orthosis)", descBn:"গোড়ালি ও পায়ের সাপোর্টের জন্য অর্থোসিস।", descEn:"Support brace for the ankle and foot.", image:"images/afo.jpg", price:"contact", category:"orthosis" },
+  { nameBn:"KAFO (নি অ্যাংকেল ফুট অর্থোসিস)", nameEn:"KAFO (Knee Ankle Foot Orthosis)", descBn:"হাঁটু থেকে পা পর্যন্ত সম্পূর্ণ সাপোর্ট।", descEn:"Full support brace from knee to foot.", image:"images/kafo.jpg", price:"contact", category:"orthosis" },
+  { nameBn:"হাঁটুর ব্রেস (Knee Brace)", nameEn:"Knee Brace", descBn:"হাঁটুর ব্যথা ও ইনজুরির জন্য সাপোর্ট ব্রেস।", descEn:"Support brace for knee pain and injury.", image:"images/knee-brace.jpg", price:"contact", category:"orthosis" },
+  { nameBn:"স্পাইনাল ব্রেস", nameEn:"Spinal Brace", descBn:"মেরুদণ্ডের সাপোর্টের জন্য ব্রেস।", descEn:"Brace for spinal support.", image:"images/spinal-brace.jpg", price:"contact", category:"orthosis" },
+  { nameBn:"সার্ভাইক্যাল কলার", nameEn:"Cervical Collar", descBn:"ঘাড়ের সাপোর্টের জন্য কলার।", descEn:"Collar for neck support.", image:"images/cervical-collar.jpg", price:"contact", category:"orthosis" },
+  { nameBn:"মিলওয়াকি ব্রেস", nameEn:"Milwaukee Brace", descBn:"স্কোলিওসিসসহ মেরুদণ্ডের বক্রতার জন্য ব্রেস।", descEn:"Brace used for scoliosis and spinal curvature.", image:"images/milwaukee-brace.jpg", price:"contact", category:"orthosis" },
+  { nameBn:"কাস্টম অর্থোসিস", nameEn:"Custom Orthosis", descBn:"রোগীর মাপ অনুযায়ী তৈরি করা অর্থোসিস।", descEn:"Orthosis custom-made to the patient's measurements.", image:"images/custom-orthosis.jpg", price:"contact", category:"orthosis" },
+  { nameBn:"মেডিকেল জুতা", nameEn:"Medical Shoe", descBn:"আরামদায়ক ও সহায়ক মেডিকেল জুতা।", descEn:"Comfortable and supportive medical footwear.", image:"images/medical-shoe.jpg", price:"contact", category:"footwear" },
+  { nameBn:"অর্থোপেডিক জুতা", nameEn:"Orthopedic Shoe", descBn:"পায়ের গঠন অনুযায়ী অর্থোপেডিক জুতা।", descEn:"Orthopedic shoes shaped to support the foot.", image:"images/orthopedic-shoe.jpg", price:"contact", category:"footwear" },
+  { nameBn:"ডায়াবেটিক কমফোর্ট ফুটওয়্যার", nameEn:"Diabetic Comfort Footwear", descBn:"ডায়াবেটিক রোগীদের জন্য নরম ও নিরাপদ জুতা।", descEn:"Soft, safe footwear designed for diabetic patients.", image:"images/diabetic-footwear.jpg", price:"contact", category:"footwear" },
+  { nameBn:"হুইলচেয়ার", nameEn:"Wheelchair", descBn:"ফোল্ডিং হুইলচেয়ার, বিভিন্ন মডেলে পাওয়া যায়।", descEn:"Folding wheelchairs available in multiple models.", image:"images/wheelchair.jpg", price:"contact", category:"mobility" },
+  { nameBn:"ওয়াকার", nameEn:"Walker", descBn:"নিরাপদে হাঁটার জন্য সাপোর্ট ওয়াকার।", descEn:"Support walker for safe walking.", image:"images/walker.jpg", price:"contact", category:"mobility" },
+  { nameBn:"ক্রাচ", nameEn:"Crutch", descBn:"সাময়িক বা দীর্ঘমেয়াদি সাপোর্টের জন্য ক্রাচ।", descEn:"Crutches for short or long-term support.", image:"images/crutch.jpg", price:"contact", category:"mobility" },
+  { nameBn:"ওয়াকিং স্টিক", nameEn:"Walking Stick", descBn:"দৈনন্দিন চলাফেরায় সহায়ক ওয়াকিং স্টিক।", descEn:"Walking sticks to help with everyday mobility.", image:"images/walking-stick.jpg", price:"contact", category:"mobility" },
+  { nameBn:"হাসপাতাল বেড", nameEn:"Hospital Bed", descBn:"বাড়িতে ব্যবহারের উপযোগী হাসপাতাল বেড।", descEn:"Hospital beds suitable for home use.", image:"images/hospital-bed.jpg", price:"contact", category:"mobility" },
+  { nameBn:"সার্জিক্যাল সরঞ্জাম", nameEn:"Surgical Products", descBn:"সার্জিক্যাল বেল্টসহ প্রয়োজনীয় সরঞ্জাম।", descEn:"Surgical belts and other essential items.", image:"images/surgical.jpg", price:"contact", category:"surgical" }
+];
+
+const priceText = { bn:"মূল্য জানতে যোগাযোগ করুন", en:"Contact for Price" };
+
+/* ---------- render products ---------- */
+const grid = document.getElementById('productGrid');
+const noResults = document.getElementById('noResults');
+
+function catLabel(cat){
+  const map = {
+    prosthetic:{bn:"প্রস্থেটিক",en:"Prosthetic"},
+    orthosis:{bn:"অর্থোসিস",en:"Orthosis"},
+    footwear:{bn:"মেডিকেল জুতা",en:"Medical Shoe"},
+    mobility:{bn:"মোবিলিটি",en:"Mobility"},
+    surgical:{bn:"সার্জিক্যাল",en:"Surgical"}
+  };
+  return map[cat] || {bn:cat,en:cat};
+}
+
+function buildWhatsAppLink(p){
+  const bn = `হ্যালো Lead Orthosis Centre, আমি ${p.nameBn} সম্পর্কে জানতে ও অর্ডার করতে আগ্রহী। মূল্য ও বিস্তারিত জানান।`;
+  const en = `Hello Lead Orthosis Centre, I am interested in ordering ${p.nameEn}. Please provide price and details.`;
+  const msg = document.body.classList.contains('lang-en') ? en : bn;
+  return `https://wa.me/8801710152294?text=${encodeURIComponent(msg)}`;
+}
+
+function renderProducts(){
+  grid.innerHTML = '';
+  const activeFilter = document.querySelector('.filter-btn.active').dataset.filter;
+  const q = document.getElementById('searchInput').value.trim().toLowerCase();
+
+  const filtered = products.filter(p => {
+    const matchesCat = activeFilter === 'all' || p.category === activeFilter;
+    const haystack = (p.nameBn + ' ' + p.nameEn).toLowerCase();
+    const matchesSearch = !q || haystack.includes(q);
+    return matchesCat && matchesSearch;
+  });
+
+  noResults.classList.toggle('show', filtered.length === 0);
+
+  filtered.forEach(p => {
+    const card = document.createElement('div');
+    card.className = 'product-card reveal in';
+    const cl = catLabel(p.category);
+    const price = document.body.classList.contains('lang-en') ? priceText.en : priceText.bn;
+    card.innerHTML = `
+      <div class="product-photo" data-img="${p.image}" data-alt-bn="${p.nameBn}" data-alt-en="${p.nameEn}">
+        <span class="cat-tag"><span data-bn-only>${cl.bn}</span><span data-en-only>${cl.en}</span></span>
+        <img src="${p.image}" alt="${p.nameBn} | ${p.nameEn}" loading="lazy"
+             onerror="this.parentElement.innerHTML='<span class=&quot;cat-tag&quot;><span data-bn-only>${cl.bn}</span><span data-en-only>${cl.en}</span></span><div class=&quot;img-fallback&quot;><i class=&quot;fas fa-image&quot;></i><span data-bn-only>ছবি শীঘ্রই আসছে</span><span data-en-only>Photo coming soon</span></div>'; applyLangToNode(this.parentElement);">
+      </div>
+      <div class="product-info">
+        <div class="product-title"><span data-bn-only>${p.nameBn}</span><span data-en-only>${p.nameEn}</span><small><span data-bn-only>${p.nameEn}</span><span data-en-only>${p.nameBn}</span></small></div>
+        <div class="product-desc"><span data-bn-only>${p.descBn}</span><span data-en-only>${p.descEn}</span></div>
+        <div class="product-price">${price}</div>
+        <div class="product-actions">
+          <a href="${buildWhatsAppLink(p)}" target="_blank" rel="noopener" class="btn btn-whatsapp"><i class="fab fa-whatsapp"></i> <span data-bn-only>অর্ডার</span><span data-en-only>Order</span></a>
+          <a href="tel:01710152294" class="btn btn-outline"><i class="fas fa-phone-alt"></i> <span data-bn-only>কল</span><span data-en-only>Call</span></a>
+        </div>
+      </div>`;
+    grid.appendChild(card);
+  });
+
+  applyLangToNode(grid);
+
+  // lightbox bindings
+  grid.querySelectorAll('.product-photo').forEach(el=>{
+    el.addEventListener('click', () => {
+      const img = el.querySelector('img');
+      if(!img) return; // fallback tile has no real image to zoom
+      const isEn = document.body.classList.contains('lang-en');
+      openLightbox(img.src, isEn ? el.dataset.altEn : el.dataset.altBn);
+    });
+  });
+}
+
+/* ---------- filters + search ---------- */
+document.getElementById('filterBar').addEventListener('click', e=>{
+  const btn = e.target.closest('.filter-btn');
+  if(!btn) return;
+  document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  renderProducts();
+});
+document.getElementById('searchInput').addEventListener('input', renderProducts);
+function setFilter(cat){
+  document.querySelectorAll('.filter-btn').forEach(b=>b.classList.toggle('active', b.dataset.filter===cat));
+  renderProducts();
+}
+
+/* ---------- lightbox ---------- */
+const lightbox = document.getElementById('lightbox');
+const lightboxImg = document.getElementById('lightboxImg');
+function openLightbox(src, alt){
+  lightboxImg.src = src;
+  lightboxImg.alt = alt || '';
+  lightbox.classList.add('open');
+}
+document.getElementById('lightboxClose').addEventListener('click', ()=>lightbox.classList.remove('open'));
+lightbox.addEventListener('click', e=>{ if(e.target === lightbox) lightbox.classList.remove('open'); });
+document.addEventListener('keydown', e=>{ if(e.key === 'Escape') lightbox.classList.remove('open'); });
+
+/* ============================================================
+   FAQ DATA + RENDER
+   ============================================================ */
+const faqs = [
+  { qBn:"কৃত্রিম পা কোথায় পাওয়া যায়?", qEn:"Where can I get a prosthetic leg in Bangladesh?", aBn:"Lead Orthosis Centre, ময়মনসিংহে কৃত্রিম পা সরবরাহ ও ফিটিং সেবা দেওয়া হয়। বিস্তারিত জানতে কল বা হোয়াটসঅ্যাপ করুন।", aEn:"Lead Orthosis Centre in Mymensingh provides prosthetic leg supply and fitting. Call or WhatsApp us for details." },
+  { qBn:"ময়মনসিংহে অর্থোসিস কোথায় পাওয়া যায়?", qEn:"Where can I find orthosis services in Mymensingh?", aBn:"আমাদের ময়মনসিংহে দুটি শাখা রয়েছে — ভাটিকাশর ও বাঘমারা মোড়, যেখানে অর্থোসিস সেবা পাওয়া যায়।", aEn:"We have two branches in Mymensingh — Vatikashar and Bagmara Mor — where orthosis services are available." },
+  { qBn:"মেডিকেল জুতা কোথায় পাওয়া যায়?", qEn:"Where can I buy medical shoes?", aBn:"আমাদের শাখাগুলোতে মেডিকেল ও অর্থোপেডিক জুতা পাওয়া যায়। সাইজ ও মূল্য জানতে কল করুন।", aEn:"Medical and orthopedic shoes are available at our branches. Call us to check sizes and pricing." },
+  { qBn:"হুইলচেয়ার কোথায় পাওয়া যায়?", qEn:"Where can I buy a wheelchair?", aBn:"Lead Orthosis Centre-এ হুইলচেয়ার, ওয়াকার ও ক্রাচ পাওয়া যায়। হোয়াটসঅ্যাপে অর্ডার করা যায়।", aEn:"Wheelchairs, walkers and crutches are available at Lead Orthosis Centre. You can order via WhatsApp." },
+  { qBn:"Knee brace কি পাওয়া যায়?", qEn:"Do you provide knee braces?", aBn:"হ্যাঁ, বিভিন্ন ধরনের knee brace আমাদের কাছে পাওয়া যায়।", aEn:"Yes, we carry several types of knee braces." },
+  { qBn:"কৃত্রিম পায়ের দাম কত?", qEn:"How much does a prosthetic leg cost?", aBn:"মূল্য রোগীর প্রয়োজন ও ধরনের উপর নির্ভর করে, তাই সঠিক মূল্য জানতে সরাসরি কল বা হোয়াটসঅ্যাপে যোগাযোগ করুন।", aEn:"Price depends on the patient's needs and type of prosthesis, so please contact us by call or WhatsApp for an accurate quote." },
+  { qBn:"মেডিকেল জুতার দাম কত?", qEn:"How much do medical shoes cost?", aBn:"জুতার ধরন অনুযায়ী মূল্য ভিন্ন হয়। সঠিক মূল্য জানতে কল করুন।", aEn:"Pricing varies by shoe type. Please call us for an accurate price." },
+  { qBn:"কাস্টম ব্রেস তৈরি করা হয় কি?", qEn:"Do you provide custom braces?", aBn:"হ্যাঁ, রোগীর মাপ অনুযায়ী কাস্টম অর্থোসিস ও ব্রেস তৈরি করা হয়।", aEn:"Yes, we fabricate custom orthosis and braces based on each patient's measurements." }
+];
+
+const faqList = document.getElementById('faqList');
+faqs.forEach((f, i) => {
+  const item = document.createElement('div');
+  item.className = 'faq-item';
+  item.innerHTML = `
+    <button class="faq-q" aria-expanded="false">
+      <span><span data-bn-only>${f.qBn}</span><span data-en-only>${f.qEn}</span></span>
+      <i class="fas fa-plus"></i>
+    </button>
+    <div class="faq-a"><p><span data-bn-only>${f.aBn}</span><span data-en-only>${f.aEn}</span></p></div>`;
+  faqList.appendChild(item);
+});
+faqList.addEventListener('click', e=>{
+  const q = e.target.closest('.faq-q');
+  if(!q) return;
+  const item = q.parentElement;
+  const wasOpen = item.classList.contains('open');
+  faqList.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('open'));
+  if(!wasOpen) item.classList.add('open');
+});
+applyLangToNode(faqList);
+
+/* ============================================================
+   LANGUAGE SWITCH
+   ============================================================ */
+function applyLangToNode(node){ /* placeholder kept for structure; language is CSS-driven via body class */ }
+
+function setLang(lang){
+  document.body.classList.toggle('lang-bn', lang==='bn');
+  document.body.classList.toggle('lang-en', lang==='en');
+  document.getElementById('btn-lang-bn').classList.toggle('active', lang==='bn');
+  document.getElementById('btn-lang-en').classList.toggle('active', lang==='en');
+  document.documentElement.lang = lang;
+  const search = document.getElementById('searchInput');
+  search.placeholder = lang === 'bn' ? 'প্রোডাক্ট খুঁজুন...' : 'Search products...';
+  renderProducts(); // rebuild so WhatsApp messages / price text match the language
+  localStorage.setItem('leadOrthosisLang', lang);
+}
+
+/* remember language choice */
+(function initLang(){
+  const saved = localStorage.getItem('leadOrthosisLang');
+  if(saved === 'en') setLang('en'); else setLang('bn');
+})();
+
+/* ---------- mobile nav toggle ---------- */
+const navToggle = document.getElementById('navToggle');
+const mnav = document.getElementById('mnav');
+navToggle.addEventListener('click', ()=>{
+  const open = mnav.classList.toggle('open');
+  navToggle.setAttribute('aria-expanded', open);
+});
+mnav.querySelectorAll('a').forEach(a=>a.addEventListener('click', ()=>mnav.classList.remove('open')));
+
+/* ---------- contact form -> WhatsApp ---------- */
+document.getElementById('contactForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  const name = this.name.value.trim();
+  const phone = this.phone.value.trim();
+  const product = this.product.value.trim();
+  const message = this.message.value.trim();
+  const isEn = document.body.classList.contains('lang-en');
+  const text = isEn
+    ? `Hello Lead Orthosis Centre, my name is ${name} (phone: ${phone}). I'm interested in: ${product || 'general inquiry'}. ${message}`
+    : `হ্যালো Lead Orthosis Centre, আমার নাম ${name} (ফোন: ${phone})। আমি আগ্রহী: ${product || 'সাধারণ জিজ্ঞাসা'}। ${message}`;
+  window.open(`https://wa.me/8801710152294?text=${encodeURIComponent(text)}`, '_blank');
+});
+
+/* ---------- scroll reveal ---------- */
+const revealTargets = document.querySelectorAll('.service-card, .why-card, .branch-card, .about-photo');
+revealTargets.forEach(el=>el.classList.add('reveal'));
+const io = new IntersectionObserver(entries=>{
+  entries.forEach(en=>{ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } });
+},{threshold:0.15});
+revealTargets.forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
+
